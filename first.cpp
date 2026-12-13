@@ -2,6 +2,6 @@
 using namespace std;
 
 int main(){
-    cout<<"Hello World"<<endl;
-    cout<<"AAyush"<<endl;
-}
+    cout<<"Hello World "<<endl;
+    cout<<"AAyush gupta"<<endl;
+} 
